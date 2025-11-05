@@ -20,6 +20,16 @@ export class BotCommand {
     private readonly userService: UserService,
   ) {}
 
+  @Hears('🇰🇷 Koreyaga yo‘l')
+  async WayToKorea(@Ctx() ctx: Context) {
+    await ctx.reply('Kitob tez orada botga yuklanadi!');
+  }
+  @Hears('🧮 Visa kalkulyator')
+  async VisaCalculator(@Ctx() ctx: Context) {
+    await ctx.reply(
+      "Visa kalkulyator ustida ish olib boryapmiz.\n\n Tez kunda e'tiboringizga havola etamiz!",
+    );
+  }
   @Hears('📚 Darslar')
   async Lessons(@Ctx() ctx: Context) {
     try {
